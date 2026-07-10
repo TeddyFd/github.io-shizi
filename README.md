@@ -17,7 +17,6 @@
 ### 使用Docker Compose（推荐）
 ```bash
 # 克隆项目
-git clone https://github.com/dhjz/hanzi-study.git
 cd hanzi-study
 
 # 启动容器
@@ -63,5 +62,4 @@ docker-compose restart
 - <img src="https://gcore.jsdelivr.net/gh/dhjz/hanzi-study@master/appimg/app5.jpg" style="width: 340px;"/>
 - <img src="https://gcore.jsdelivr.net/gh/dhjz/hanzi-study@master/appimg/app6.jpg" style="width: 340px;"/>
 
-- 项目地址: [https://github.com/dhjz/hanzi-study]( https://github.com/dhjz/hanzi-study)  
-- 预览地址: [https://dhjz.github.io/hanzi-study/](https://dhjz.github.io/hanzi-study/)
+- 预览地址: (https://teddyfd.github.io/nezhashizi/)/]((https://teddyfd.github.io/nezhashizi/)/)
