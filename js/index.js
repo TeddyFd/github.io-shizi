@@ -251,10 +251,10 @@ Vue.createApp({
           writeHanzi(document.getElementById('stroke-write'), this.currItem.w, 180, (_, finish, total) => {
             this.strokeStatus = [finish, total]
             if (finish === total) {
-              playAudio('correct')
-              playAudio('correct-stroke')
+              playAudio('correct', 0.7)
+              playAudio('correct-stroke', 0.7)
               if (!this.gameStep.includes(1)) this.gameStep.push(1)
-              const nextTimer = setTimeout(() => this.goNextLevel(), 1200)
+              const nextTimer = setTimeout(() => this.goNextLevel(), 3200)
               this.gameTimers.push(nextTimer)
             }
           })
@@ -281,12 +281,12 @@ Vue.createApp({
       if (this.gameStatus == 'correct') return
       if (item.w == this.currItem.w) {
         console.log(6666666666);
-        playAudio('correct')
-        playAudio('correct-listen')
+        playAudio('correct', 0.7)
+        playAudio('correct-listen', 0.7)
         item.status = 'correct'
         this.gameStatus = 'correct'
         if (!this.gameStep.includes(2)) this.gameStep.push(2)
-        const nextTimer = setTimeout(() => this.goNextLevel(), 1200)
+        const nextTimer = setTimeout(() => this.goNextLevel(), 3200)
         this.gameTimers.push(nextTimer)
       } else {
         playAudio('wrong')
@@ -306,10 +306,10 @@ Vue.createApp({
         let temp = this.drawStatus + 10
         this.drawStatus = temp > 100 ? 100 : temp
         if (this.drawStatus === 100) {
-          playAudio('correct-stroke')
+          playAudio('correct-stroke', 0.7)
           this.gameStatus = 'correct'
           if (!this.gameStep.includes(3)) this.gameStep.push(3)
-          const nextTimer = setTimeout(() => this.goNextLevel(), 1000)
+          const nextTimer = setTimeout(() => this.goNextLevel(), 3000)
           this.gameTimers.push(nextTimer)
         }
 

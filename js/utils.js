@@ -16,8 +16,9 @@ function delStorage(key) {
 }
 
 window._playingAudios = []
-function playAudio(type) {
+function playAudio(type, volume = 1) {
   const audio = new Audio(`./audio/${type}.mp3`)
+  audio.volume = volume
   window._playingAudios.push(audio)
   audio.addEventListener('ended', () => {
     window._playingAudios = window._playingAudios.filter(a => a !== audio)
